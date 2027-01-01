@@ -1,0 +1,12 @@
+Simulator: Icarus Verilog 12.0 (EDA Playground)
+Compile options: -Wall -g2012
+Design: design.sv (alu_4bit)
+Testbench: testbench.sv (tb_alu_4bit)
+Waveform: dump.vcd (0ps to 4,096,000ps)
+
+------------------------------------------------------------
+Total vectors tested: 4096
+Total mismatches:     0
+PASS
+------------------------------------------------------------
+testbench.sv:128: $finish called at 4096000 (1ps)
